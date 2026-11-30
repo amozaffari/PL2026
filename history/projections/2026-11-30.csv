@@ -1,0 +1,21 @@
+date,team,exp_points,exp_gd,p_champion,p_top4,p_top6,p_relegation,median_position,source
+2026-11-30,Arsenal,80.1,34.0,0.7525,0.9853,0.9982,0.0,1,market_implied
+2026-11-30,Liverpool,70.9,28.4,0.1316,0.8179,0.9517,0.0,3,market_implied
+2026-11-30,Man City,67.0,20.6,0.0477,0.604,0.8496,0.0,4,market_implied
+2026-11-30,Brighton,65.6,27.9,0.0352,0.5521,0.8101,0.0001,4,market_implied
+2026-11-30,Chelsea,63.4,17.1,0.0145,0.3862,0.694,0.0,5,market_implied
+2026-11-30,Bournemouth,60.6,10.9,0.008,0.2299,0.5133,0.0003,6,market_implied
+2026-11-30,Brentford,60.0,19.4,0.0064,0.2136,0.5043,0.0002,6,market_implied
+2026-11-30,Leeds,58.9,12.8,0.0037,0.161,0.4183,0.0007,7,market_implied
+2026-11-30,Aston Villa,51.1,-2.5,0.0001,0.0165,0.0809,0.0146,10,market_implied
+2026-11-30,Everton,49.6,-6.9,0.0002,0.0112,0.0529,0.0296,11,market_implied
+2026-11-30,Newcastle,49.1,-6.1,0.0,0.0075,0.0427,0.0325,11,market_implied
+2026-11-30,Tottenham,48.9,-4.5,0.0001,0.0075,0.041,0.0291,12,market_implied
+2026-11-30,Hull,47.5,-5.1,0.0,0.0046,0.0245,0.0479,12,market_implied
+2026-11-30,Nott'm Forest,44.3,-10.4,0.0,0.0019,0.011,0.1271,14,market_implied
+2026-11-30,Coventry,40.6,-22.0,0.0,0.0001,0.0021,0.303,16,market_implied
+2026-11-30,Fulham,40.5,-12.8,0.0,0.0004,0.0024,0.282,16,market_implied
+2026-11-30,Ipswich,40.1,-19.1,0.0,0.0002,0.0018,0.3151,16,market_implied
+2026-11-30,Man United,39.7,-19.2,0.0,0.0001,0.0011,0.3476,16,market_implied
+2026-11-30,Sunderland,36.6,-24.0,0.0,0.0,0.0001,0.5509,18,market_implied
+2026-11-30,Crystal Palace,29.0,-38.8,0.0,0.0,0.0,0.9193,20,market_implied
